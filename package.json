@@ -1,0 +1,47 @@
+{
+  "name": "action-publy-publish",
+  "description": "Publy Github publish action",
+  "version": "0.1.0",
+  "author": "",
+  "type": "module",
+  "private": true,
+  "homepage": "https://github.com/Ben-PP/action-publy-publish#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ben-PP/action-publy-publish.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ben-PP/action-publy-publish/issues"
+  },
+  "keywords": [
+    "actions"
+  ],
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "bundle": "npm run package",
+    "local-action": "npx @github/local-action . src/main.js .env",
+    "package": "npx rollup --config rollup.config.js",
+    "package:watch": "npm run package -- --watch"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "axios": "^1.12.2"
+  },
+  "devDependencies": {
+    "@github/local-action": "^6.0.0",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "make-coverage-badge": "^1.2.0",
+    "rollup": "^4.52.3"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-linux-x64-gnu": "*"
+  }
+}
