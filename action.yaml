@@ -1,0 +1,29 @@
+name: Publy Publish Action
+description: A GitHub Action to trigger a publish on a Publy server.
+
+# Add your action's branding here. This will appear on the GitHub Marketplace.
+#branding:
+#  icon: heart
+#  color: red
+
+# Define your inputs here.
+inputs:
+  publy-url:
+    description: Base url of the Publy server.
+    required: true
+    default: ''
+  pub:
+    description: Pub to publish.
+    required: true
+    default: ''
+  api-token:
+    description: API token for authentication with the Publy server.
+    required: true
+    default: ''
+
+# Define your outputs here.
+# outputs:
+
+runs:
+  using: node24
+  main: dist/index.js
